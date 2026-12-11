@@ -17,13 +17,16 @@ import 'package:flutter_animation/pages/splash_screen.dart';
 import 'package:flutter_animation/pages/swipeable_button_animation.dart';
 import 'package:flutter_animation/pages/swiper_animation.dart';
 import 'package:get/get.dart';
+import 'package:rive/rive.dart';
 import 'models/page_model.dart';
 import 'pages/download_button_animation.dart';
 import 'pages/animated_onboarding.dart';
 import 'app_routes.dart';
 import 'pages/button_animation.dart';
 
-void main() {
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  await RiveNative.init();
   runApp(const MyApp());
 }
 
