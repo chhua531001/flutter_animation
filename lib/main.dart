@@ -26,7 +26,15 @@ import 'pages/button_animation.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await RiveNative.init();
+  final riveInit = await RiveNative.init();
+  switch (riveInit) {
+    case RiveNativeReady():
+      break;
+    case RiveRendererUnavailable(:final reason):
+      debugPrint('Rive renderer unavailable: $reason');
+    case RiveNativeInitFailed(:final message):
+      debugPrint('Rive initialization failed: $message');
+  }
   runApp(const MyApp());
 }
 
