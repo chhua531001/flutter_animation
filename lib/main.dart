@@ -104,6 +104,10 @@ class _MyHomePageState extends State<MyHomePage> {
           return Column(
             children: [
               ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: currentPage.color,
+                  foregroundColor: Colors.white,
+                ),
                 onPressed: () {
                   //傳送參數到想顯示的頁面
                   Navigator.pushNamed(
