@@ -26,7 +26,8 @@ class _ShimmerLoaderState extends State<ShimmerLoader> {
       name: 'Lucas Johnson',
       username: '@LucJ',
       image:
-      "https://a.storyblok.com/f/191576/1200x800/faa88c639f/round_profil_picture_before_.webp",
+        // "https://a.storyblok.com/f/191576/1200x800/faa88c639f/round_profil_picture_before_.webp",
+        "https://i.pravatar.cc/800",
     ),
     User(
       name: 'Emily Rodriguez',
